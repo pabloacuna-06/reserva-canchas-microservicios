@@ -15,8 +15,7 @@ El proyecto puede ejecutarse localmente mediante Docker Compose y también se en
 ## Integrantes
 
 - Pablo Acuña
-- Benjamin Cea
-- Abraham Puente
+
 
 ---
 
